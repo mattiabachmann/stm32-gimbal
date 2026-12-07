@@ -16,9 +16,14 @@ Development of a two-axis gimbal for active roll and pitch stabilization, combin
 
 ### Mechanical Design
 - Mechanical design and assembly in Onshape
-<img width="1105" height="870" alt="Screenshot 2026-11-27 083836_edited" src="https://github.com/user-attachments/assets/06cb51bb-56c7-4a58-b733-532d70dd199d" />
-<img width="916" height="786" alt="Screenshot 2026-11-27 083731_edited" src="https://github.com/user-attachments/assets/aae88ff5-cf6a-410c-b8ee-c2ff4722035f" />
-<img width="926" height="736" alt="Screenshot 2026-11-27 083920_edited" src="https://github.com/user-attachments/assets/a7893765-ed0c-48f0-bb21-bc7c07e2a1c3" />
+<img width="1620" height="1112" alt="cadv1" src="https://github.com/user-attachments/assets/dc22fe65-432b-439a-b95b-86b19e9b2b56" />
+<img width="1364" height="910" alt="cad_roll" src="https://github.com/user-attachments/assets/8f5d3654-03c8-4813-be3a-217e96dbc3ee" />
+- Assembly and intial tests
+
+https://github.com/user-attachments/assets/701ca573-ff3b-4c8f-a130-7023c0e1555d
+
+
+
 
 
 
